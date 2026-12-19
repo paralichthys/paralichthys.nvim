@@ -63,7 +63,7 @@ Open a true-color Neovim terminal, then run:
 :lua require("paralichthys.preview").open()
 ```
 
-The command opens three tabs with correctly assigned Java, Python, and Lua filetypes. Repeat with `patina`, `penumbra`, and `petrichor` to compare the examples in the same editor. The preview uses Neovim's built-in syntax; Treesitter captures are defined and will be used when a parser and Treesitter integration are installed.
+The command opens tabs with correctly assigned Java, Python, JavaScript, TypeScript, Lua, Go, and Rust filetypes. Repeat with `patina`, `penumbra`, and `petrichor` to compare the examples in the same editor. The preview uses Neovim's built-in syntax; Treesitter captures are defined and will be used when a parser and Treesitter integration are installed.
 
 Run the automated headless suite with `make test`. It checks all four themes, key highlight coverage, terminal palette assignment, repeat loading, switching, overrides, and Java/Python/Lua filetype setup.
 

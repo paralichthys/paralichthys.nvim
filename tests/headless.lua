@@ -78,8 +78,9 @@ for _, tab in ipairs(vim.api.nvim_list_tabpages()) do
   local name = vim.api.nvim_buf_get_name(buf)
   if name:match("paralichthys%-") then preview_types[vim.bo[buf].filetype] = true end
 end
-assert(#vim.api.nvim_list_tabpages() == tabs_before + 3, "preview should open three language tabs")
-for _, filetype in ipairs({ "java", "python", "lua" }) do
+local preview_filetypes = { "java", "python", "javascript", "typescript", "lua", "go", "rust" }
+assert(#vim.api.nvim_list_tabpages() == tabs_before + #preview_filetypes, "preview should open one tab per language")
+for _, filetype in ipairs(preview_filetypes) do
   assert(preview_types[filetype], "preview missing " .. filetype .. " tab")
 end
 
