@@ -19,7 +19,7 @@ With `lazy.nvim`:
 
 ```lua
 {
-  "your-username/paralichthys.nvim",
+  "paralichthys/paralichthys.nvim",
   lazy = false,
   priority = 1000,
   config = function()
