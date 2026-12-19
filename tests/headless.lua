@@ -8,6 +8,22 @@ local required = {
   "TelescopeSelection", "BlinkCmpMenu", "NeoTreeNormal", "WhichKey", "lualine_insert_a",
 }
 
+local function luminance(rgb)
+  local function channel(value)
+    value = value / 255
+    return value <= 0.04045 and value / 12.92 or ((value + 0.055) / 1.055) ^ 2.4
+  end
+  local red = math.floor(rgb / 65536) % 256
+  local green = math.floor(rgb / 256) % 256
+  local blue = rgb % 256
+  return 0.2126 * channel(red) + 0.7152 * channel(green) + 0.0722 * channel(blue)
+end
+
+local function contrast(a, b)
+  local light, dark = math.max(luminance(a), luminance(b)), math.min(luminance(a), luminance(b))
+  return (light + 0.05) / (dark + 0.05)
+end
+
 for _, name in ipairs(names) do
   vim.cmd.colorscheme(name)
   assert(vim.g.colors_name == name, "colorscheme name not set: " .. name)
@@ -18,6 +34,10 @@ for _, name in ipairs(names) do
   end
   local normal = vim.api.nvim_get_hl(0, { name = "Normal", link = false })
   assert(normal.fg and normal.bg, "Normal requires foreground and background: " .. name)
+  assert(contrast(normal.fg, normal.bg) >= 12, "Normal contrast is too low: " .. name)
+  local palette = require("paralichthys").get_palette(name)
+  local muted = tonumber(palette.muted:sub(2), 16)
+  assert(contrast(muted, normal.bg) >= 5.5, "muted text contrast is too low: " .. name)
 end
 
 -- Repeated application and theme switching must replace previous colors cleanly.
