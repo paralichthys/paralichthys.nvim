@@ -6,18 +6,12 @@ A collection of carefully crafted colorschemes for comfortable long-term coding.
 
 | Theme | Character | Palette direction |
 | --- | --- | --- |
-| **paralux** | Modern, refined, luminous | Mist white, midnight-blue text, lavender, muted cyan |
-| **patina** | Warm, organic, timeless | Dark olive, aged copper, sage, verdigris |
-| **penumbra** | Minimal, atmospheric, restrained | Charcoal, dusty violet, muted blue, ash |
-| **petrichor** | Natural, calm, refreshing | Rainy slate, moss, earth, misty blue-gray |
+| **paralux** | Modern, refined, luminous | `BG` $\boxed{\color{#f2f5f8}{\text{mist white}}}$ `#f2f5f8` · $\color{#1e2b3b}{\text{midnight blue}}$ `#1e2b3b` · $\color{#6d5c94}{\text{lavender}}$ `#6d5c94` · $\color{#2f6688}{\text{sky blue}}$ `#2f6688` · $\color{#2f7164}{\text{aqua}}$ `#2f7164` |
+| **patina** | Warm, organic, timeless | $\color{#20211d}{\text{dark olive}}$ `#20211d` · $\color{#c49a78}{\text{copper}}$ `#c49a78` · $\color{#a5b18c}{\text{sage}}$ `#a5b18c` · $\color{#86a99b}{\text{verdigris}}$ `#86a99b` |
+| **penumbra** | Minimal, atmospheric, restrained | $\color{#191a20}{\text{charcoal}}$ `#191a20` · $\color{#b1a0c1}{\text{dusty violet}}$ `#b1a0c1` · $\color{#9aa8c5}{\text{periwinkle}}$ `#9aa8c5` · $\color{#c19a9f}{\text{muted rose}}$ `#c19a9f` |
+| **petrichor** | Natural, calm, refreshing | $\color{#1b2021}{\text{rainy slate}}$ `#1b2021` · $\color{#a4b39a}{\text{moss}}$ `#a4b39a` · $\color{#80aec2}{\text{rain blue}}$ `#80aec2` · $\color{#c29e7d}{\text{earth}}$ `#c29e7d` · $\color{#85aaae}{\text{misty teal}}$ `#85aaae` |
 
 Paralux is the light theme; patina, penumbra, and petrichor are dark themes. All provide editor UI, classic syntax, Treesitter captures, LSP semantic tokens, diagnostics, terminal colors, and highlights for Telescope, Blink.cmp, Snacks Explorer, Neo-tree, NvimTree, Lualine, and Which-key. Optional plugin highlight names are harmless when those plugins are absent.
-
-## Theme colors
-
-The swatches show each theme's background, foreground, and main syntax colors. Petrichor's code colors use its syntax-specific palette.
-
-![Color swatches for paralux, patina, penumbra, and petrichor](assets/theme-palettes.svg)
 
 ## Install
 
