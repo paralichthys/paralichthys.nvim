@@ -52,6 +52,12 @@ for _, name in ipairs(names) do
   for _, role in ipairs({ "keyword", "func", "string", "type", "number" }) do
     assert(contrast(tonumber(palette[role]:sub(2), 16), normal.bg) >= 5, role .. " contrast is too low: " .. name)
   end
+  local syntax_palette = palette.syntax or palette
+  for group, role in pairs({ Keyword = "keyword", Function = "func", String = "string", Number = "number", Type = "type" }) do
+    local spec = vim.api.nvim_get_hl(0, { name = group, link = false })
+    assert(spec.fg == tonumber(syntax_palette[role]:sub(2), 16), group .. " syntax role mismatch: " .. name)
+    assert(contrast(spec.fg, normal.bg) >= 5, group .. " syntax contrast is too low: " .. name)
+  end
   local cursor = vim.api.nvim_get_hl(0, { name = "Cursor", link = false })
   assert(cursor.bg == tonumber(palette.cursor:sub(2), 16), "cursor color missing: " .. name)
   assert(cursor.fg == tonumber(palette.cursor_text:sub(2), 16), "cursor text color missing: " .. name)

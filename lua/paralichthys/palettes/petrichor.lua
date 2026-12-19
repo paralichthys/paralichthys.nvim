@@ -11,4 +11,10 @@ return {
   operator = "#9fb1ad", punctuation = "#879995", tag = "#bd9584", regex = "#a9b3aa",
   error = "#c98583", warning = "#bea16e", info = "#8ba9b0", hint = "#91a19d", success = "#91a785",
   diff_add = "#2d3a31", diff_change = "#333b3b", diff_delete = "#402f30",
+  syntax = {
+    keyword = "#a4b39a", func = "#80aec2", string = "#c29e7d", number = "#c9a76b",
+    constant = "#c9a76b", type = "#85aaae", variable = "#dde5e0", parameter = "#c8d2ce",
+    property = "#a9c0bf", operator = "#aabbb7", punctuation = "#99aaa6", regex = "#bb947a",
+    accent_alt = "#83aeb8", tag = "#b98f7d",
+  },
 }
