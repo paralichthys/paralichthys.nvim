@@ -6,12 +6,12 @@ A collection of carefully crafted colorschemes for comfortable long-term coding.
 
 | Theme | Character | Palette direction |
 | --- | --- | --- |
-| **paralux** | Modern, refined, luminous | Midnight blue, lavender, muted cyan |
+| **paralux** | Modern, refined, luminous | Mist white, midnight-blue text, lavender, muted cyan |
 | **patina** | Warm, organic, timeless | Dark olive, aged copper, sage, verdigris |
 | **penumbra** | Minimal, atmospheric, restrained | Charcoal, dusty violet, muted blue, ash |
 | **petrichor** | Natural, calm, refreshing | Rainy slate, moss, earth, misty blue-gray |
 
-All themes provide editor UI, classic syntax, Treesitter captures, LSP semantic tokens, diagnostics, terminal colors, and highlights for Telescope, Blink.cmp, Neo-tree, Lualine, and Which-key. Optional plugin highlight names are harmless when those plugins are absent.
+Paralux is the light theme; patina, penumbra, and petrichor are dark themes. All provide editor UI, classic syntax, Treesitter captures, LSP semantic tokens, diagnostics, terminal colors, and highlights for Telescope, Blink.cmp, Neo-tree, Lualine, and Which-key. Optional plugin highlight names are harmless when those plugins are absent.
 
 ## Install
 

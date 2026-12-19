@@ -10,9 +10,9 @@ function M.load(name)
   for role, color in pairs(source) do palette[role] = color end
   local highlights = require("paralichthys.highlights")
   if config.on_colors then config.on_colors(palette) end
+  vim.o.background = palette.background_mode or "dark"
   highlights.apply(palette, config.overrides and config.overrides[name], config.terminal)
   vim.g.colors_name = name
-  vim.o.background = config.background or "dark"
 end
 
 function M.setup(options)

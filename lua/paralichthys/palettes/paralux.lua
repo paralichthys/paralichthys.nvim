@@ -1,12 +1,13 @@
 -- Paralux: refracted light over deep water.
 return {
-  bg = "#171d27", bg_alt = "#1d2633", surface = "#263342", overlay = "#344252",
-  selection = "#3b4c60", line = "#202a37", border = "#45566b",
-  fg = "#c8d1dc", fg_dim = "#a2afbe", muted = "#737f91", subtle = "#566373",
-  accent = "#afa3cc", accent_alt = "#91b9c5", keyword = "#afa3cc",
-  func = "#8fafcb", type = "#91b9c5", string = "#9dbfb8", number = "#c8b18a",
-  constant = "#c8b18a", variable = "#c8d1dc", parameter = "#b9c4d0", property = "#a9bec8",
-  operator = "#9eb2c1", punctuation = "#8998aa", tag = "#c19eae", regex = "#b9a9c8",
-  error = "#cf8f9c", warning = "#c8a86f", info = "#83b2c1", hint = "#9aacc0", success = "#91b29b",
-  diff_add = "#253a38", diff_change = "#303442", diff_delete = "#432d38",
+  background_mode = "light",
+  bg = "#f2f5f8", bg_alt = "#e9eef4", surface = "#e1e8f0", overlay = "#d5dfea",
+  selection = "#cad8e8", line = "#e1e7ee", border = "#aab9c9",
+  fg = "#1e2b3b", fg_dim = "#435366", muted = "#4e5e72", subtle = "#7a8796",
+  accent = "#6d5c94", accent_alt = "#286e80", keyword = "#6d5c94",
+  func = "#2f6688", type = "#286e80", string = "#2f7164", number = "#805d24",
+  constant = "#805d24", variable = "#263545", parameter = "#3e4e60", property = "#365f6c",
+  operator = "#435c6e", punctuation = "#69798a", tag = "#8d5369", regex = "#785a8b",
+  error = "#a13f4e", warning = "#76500e", info = "#2d667f", hint = "#4d6685", success = "#3e7252",
+  diff_add = "#ddece1", diff_change = "#e5e4ef", diff_delete = "#f2dee2",
 }
