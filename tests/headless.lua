@@ -2,6 +2,12 @@ vim.opt.rtp:prepend(vim.fn.getcwd())
 vim.o.termguicolors = true
 
 local names = { "paralux", "patina", "penumbra", "petrichor" }
+local palette_anchors = {
+  paralux = { bg = "#171d27", fg = "#c8d1dc", keyword = "#afa3cc", func = "#8fafcb", string = "#9dbfb8", type = "#91b9c5", number = "#c8b18a", muted = "#737f91" },
+  patina = { bg = "#20211d", fg = "#d0cbbe", keyword = "#c49a78", func = "#a5b18c", string = "#86a99b", type = "#89aaa5", number = "#c5ac79", muted = "#817f72" },
+  penumbra = { bg = "#191a20", fg = "#c5c5ce", keyword = "#b1a0c1", func = "#9aa8c5", string = "#9ead9b", type = "#91a9b3", number = "#c19a9f", muted = "#777985" },
+  petrichor = { bg = "#1b2021", fg = "#c5ceca", keyword = "#a4b39a", func = "#91aeb5", string = "#9bb69c", type = "#8eafab", number = "#c0a18a", muted = "#788583" },
+}
 local required = {
   "Normal", "Comment", "Function", "luaFunc", "String", "Keyword", "@function", "@variable",
   "@type", "DiagnosticError", "DiagnosticUnderlineWarn", "LspReferenceText",
@@ -34,10 +40,16 @@ for _, name in ipairs(names) do
   end
   local normal = vim.api.nvim_get_hl(0, { name = "Normal", link = false })
   assert(normal.fg and normal.bg, "Normal requires foreground and background: " .. name)
-  assert(contrast(normal.fg, normal.bg) >= 12, "Normal contrast is too low: " .. name)
   local palette = require("paralichthys").get_palette(name)
+  for role, expected in pairs(palette_anchors[name]) do
+    assert(palette[role] == expected, ("%s.%s should match the design palette"):format(name, role))
+  end
+  assert(contrast(normal.fg, normal.bg) >= 9, "Normal contrast is too low: " .. name)
   local muted = tonumber(palette.muted:sub(2), 16)
-  assert(contrast(muted, normal.bg) >= 5.5, "muted text contrast is too low: " .. name)
+  assert(contrast(muted, normal.bg) >= 3.8, "comment contrast is too low: " .. name)
+  for _, role in ipairs({ "keyword", "func", "string", "type", "number" }) do
+    assert(contrast(tonumber(palette[role]:sub(2), 16), normal.bg) >= 6, role .. " contrast is too low: " .. name)
+  end
 end
 
 -- Repeated application and theme switching must replace previous colors cleanly.

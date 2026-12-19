@@ -1,12 +1,12 @@
 -- Petrichor: moss, wet stone, and the air after rain.
 return {
-  bg = "#172024", bg_alt = "#202b2e", surface = "#2a3638", overlay = "#374446",
-  selection = "#405052", line = "#202b2e", border = "#4b5c5c",
-  fg = "#e1e9e5", fg_dim = "#c0ceca", muted = "#98aaa5", subtle = "#6e8480",
-  accent = "#91aaa0", accent_alt = "#8da7b3", keyword = "#a2b5a2",
-  func = "#a2bdc2", type = "#b0b995", string = "#a6b995", number = "#c4aa83",
-  constant = "#cfad8a", variable = "#dbe4df", parameter = "#cbd8d2", property = "#bacbc4",
-  operator = "#b7cac6", punctuation = "#a8bab6", tag = "#c29682", regex = "#a9b3aa",
-  error = "#ce918c", warning = "#c7a66f", info = "#8caeb7", hint = "#9eafab", success = "#94af89",
-  diff_add = "#2d3d34", diff_change = "#343b3c", diff_delete = "#422f30",
+  bg = "#1b2021", bg_alt = "#232a2b", surface = "#2d3635", overlay = "#3a4443",
+  selection = "#45514f", line = "#252d2e", border = "#4b5a58",
+  fg = "#c5ceca", fg_dim = "#a5b2ae", muted = "#788583", subtle = "#566461",
+  accent = "#a4b39a", accent_alt = "#8eafab", keyword = "#a4b39a",
+  func = "#91aeb5", type = "#8eafab", string = "#9bb69c", number = "#c0a18a",
+  constant = "#c0a18a", variable = "#c5ceca", parameter = "#b7c2bd", property = "#a7b8ae",
+  operator = "#9fb1ad", punctuation = "#879995", tag = "#bd9584", regex = "#a9b3aa",
+  error = "#c98583", warning = "#bea16e", info = "#8ba9b0", hint = "#91a19d", success = "#91a785",
+  diff_add = "#2d3a31", diff_change = "#333b3b", diff_delete = "#402f30",
 }

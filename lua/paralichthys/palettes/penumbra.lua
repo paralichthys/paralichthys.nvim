@@ -1,12 +1,12 @@
 -- Penumbra: quiet color at the edge of shadow.
 return {
-  bg = "#17171e", bg_alt = "#202029", surface = "#292933", overlay = "#353541",
-  selection = "#41414d", line = "#202029", border = "#454550",
-  fg = "#e0dce6", fg_dim = "#c3bfcb", muted = "#9996a3", subtle = "#706f7c",
-  accent = "#aa9bbd", accent_alt = "#8798b0", keyword = "#b5a2c9",
-  func = "#a5b3c6", type = "#c0a6b4", string = "#a8b6a8", number = "#c5b49a",
-  constant = "#c5aeb2", variable = "#dddbe4", parameter = "#d0cbd8", property = "#bac0d1",
-  operator = "#c0bdcc", punctuation = "#acaab7", tag = "#c09eab", regex = "#b5a8bd",
-  error = "#cf929d", warning = "#c7ad83", info = "#91a9b8", hint = "#9e9cab", success = "#9faf9f",
-  diff_add = "#2d3935", diff_change = "#37343f", diff_delete = "#412f39",
+  bg = "#191a20", bg_alt = "#22232c", surface = "#2b2c35", overlay = "#373842",
+  selection = "#41424e", line = "#24252e", border = "#454650",
+  fg = "#c5c5ce", fg_dim = "#a7a7b2", muted = "#777985", subtle = "#5c5e68",
+  accent = "#b1a0c1", accent_alt = "#91a9b3", keyword = "#b1a0c1",
+  func = "#9aa8c5", type = "#91a9b3", string = "#9ead9b", number = "#c19a9f",
+  constant = "#c19a9f", variable = "#c5c5ce", parameter = "#b8b7c2", property = "#a9b0bc",
+  operator = "#a6a7b2", punctuation = "#898b97", tag = "#b99cae", regex = "#b0a3be",
+  error = "#c78291", warning = "#c1a278", info = "#8ca5b5", hint = "#92939f", success = "#91a293",
+  diff_add = "#2d3834", diff_change = "#35343d", diff_delete = "#402f38",
 }
