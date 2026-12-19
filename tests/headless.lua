@@ -11,7 +11,8 @@ local palette_anchors = {
 local required = {
   "Normal", "Cursor", "CursorLine", "Comment", "Function", "luaFunc", "String", "Keyword", "@function", "@variable",
   "@type", "DiagnosticError", "DiagnosticUnderlineWarn", "LspReferenceText",
-  "TelescopeSelection", "BlinkCmpMenu", "NeoTreeNormal", "SnacksPicker", "NvimTreeNormal", "WhichKey", "lualine_insert_a",
+  "TelescopeSelection", "BlinkCmpMenu", "NeoTreeNormal", "NeoTreeTitleBar", "NeoTreeTabActive",
+  "SnacksPicker", "NvimTreeNormal", "WhichKey", "lualine_insert_a",
 }
 
 local function luminance(rgb)
@@ -65,6 +66,8 @@ for _, name in ipairs(names) do
     local explorer = vim.api.nvim_get_hl(0, { name = group, link = false })
     assert(explorer.bg == tonumber(palette.bg_alt:sub(2), 16), group .. " background mismatch: " .. name)
   end
+  local neo_tree_title = vim.api.nvim_get_hl(0, { name = "NeoTreeTitleBar", link = false })
+  assert(neo_tree_title.bg == tonumber(palette.bg_alt:sub(2), 16), "Neo-tree title surface mismatch: " .. name)
 end
 
 -- Repeated application and theme switching must replace previous colors cleanly.
