@@ -44,6 +44,16 @@ local function groups(p)
   add("Underlined", p.info, nil, { underline = true }); add("Ignore", p.subtle)
   add("Todo", p.warning, p.bg_alt, { bold = true })
 
+  -- Vim's built-in Lua syntax uses luaFunc for calls; without this mapping it
+  -- falls back to Identifier and looks like an ordinary variable.
+  add("luaStatement", p.keyword); add("luaFunction", p.func); add("luaFunc", p.func)
+  add("luaRepeat", p.keyword); add("luaCond", p.keyword); add("luaOperator", p.operator)
+  add("luaConstant", p.constant); add("luaNumber", p.number); add("luaFloat", p.number)
+  add("luaString", p.string); add("luaString2", p.string); add("luaStringDelimiter", p.string)
+  add("luaCharacter", p.string); add("luaSpecial", p.regex); add("luaTable", p.type)
+  add("luaBraces", p.punctuation); add("luaParen", p.punctuation); add("luaError", p.error)
+  add("luaComment", p.muted, nil, { italic = true }); add("luaTodo", p.warning, p.bg_alt, { bold = true })
+
   -- Treesitter captures (including current and legacy capture spellings)
   add("@comment", p.muted, nil, { italic = true }); add("@comment.todo", p.warning, p.bg_alt, { bold = true })
   add("@string", p.string); add("@string.documentation", p.string, nil, { italic = true })

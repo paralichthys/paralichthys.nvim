@@ -3,7 +3,7 @@ vim.o.termguicolors = true
 
 local names = { "paralux", "patina", "penumbra", "petrichor" }
 local required = {
-  "Normal", "Comment", "Function", "String", "Keyword", "@function", "@variable",
+  "Normal", "Comment", "Function", "luaFunc", "String", "Keyword", "@function", "@variable",
   "@type", "DiagnosticError", "DiagnosticUnderlineWarn", "LspReferenceText",
   "TelescopeSelection", "BlinkCmpMenu", "NeoTreeNormal", "WhichKey", "lualine_insert_a",
 }
@@ -52,7 +52,7 @@ vim.cmd("syntax on")
 for filetype, fixture in pairs({
   java = { lines = { "public class Weather {", "  private String forecast = \"rain\";", "}" }, column = 1 },
   python = { lines = { "class Garden:", "    def freshen(self, amount=1):", "        return amount" }, column = 1 },
-  lua = { lines = { "local function freshen(amount)", "  return amount or 1", "end" }, column = 1 },
+  lua = { lines = { "local function freshen(amount)", "  return string.format(amount or 1)", "end" }, column = 1 },
 }) do
   vim.cmd("enew")
   vim.api.nvim_buf_set_lines(0, 0, -1, false, fixture.lines)
@@ -60,6 +60,13 @@ for filetype, fixture in pairs({
   assert(vim.bo.filetype == filetype, "filetype fixture failed: " .. filetype)
   local syntax_group = vim.fn.synIDattr(vim.fn.synID(1, fixture.column, 1), "name")
   assert(syntax_group ~= "", "built-in syntax did not recognize " .. filetype)
+  if filetype == "lua" then
+    local call_group = vim.fn.synIDattr(vim.fn.synID(2, 10, 1), "name")
+    assert(call_group == "luaFunc", "Lua function call should use luaFunc syntax group")
+    local call_hl = vim.api.nvim_get_hl(0, { name = call_group, link = false })
+    local palette = require("paralichthys").get_palette(vim.g.colors_name)
+    assert(call_hl.fg == tonumber(palette.func:sub(2), 16), "Lua function calls should use the semantic function color")
+  end
 end
 
 local tabs_before = #vim.api.nvim_list_tabpages()
