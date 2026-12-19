@@ -13,6 +13,12 @@ A collection of carefully crafted colorschemes for comfortable long-term coding.
 
 Paralux is the light theme; patina, penumbra, and petrichor are dark themes. All provide editor UI, classic syntax, Treesitter captures, LSP semantic tokens, diagnostics, terminal colors, and highlights for Telescope, Blink.cmp, Snacks Explorer, Neo-tree, NvimTree, Lualine, and Which-key. Optional plugin highlight names are harmless when those plugins are absent.
 
+## Theme colors
+
+The swatches show each theme's background, foreground, and main syntax colors. Petrichor's code colors use its syntax-specific palette.
+
+![Color swatches for paralux, patina, penumbra, and petrichor](assets/theme-palettes.svg)
+
 ## Install
 
 With `lazy.nvim`:
@@ -44,7 +50,7 @@ Set palette values before loading by editing a palette module, or apply highligh
 require("paralichthys").setup({
   overrides = {
     penumbra = {
-      Normal = { fg = "#d6d3dc", bg = "#1b1b22" },
+      Normal = { fg = "#e0dfe7", bg = "#191a20" },
     },
   },
 })

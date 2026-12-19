@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="470" viewBox="0 0 1260 470" role="img" aria-labelledby="title desc">
+  <title id="title">paralichthys.nvim theme color palettes</title>
+  <desc id="desc">Color swatches and hexadecimal values for the background, foreground, keyword, function, string, type, number, and comment colors in all four themes.</desc>
+  <rect width="1260" height="470" rx="16" fill="#f4f5f7"/>
+  <text x="24" y="34" fill="#222832" font-family="sans-serif" font-size="19" font-weight="700">Theme palettes</text>
+  <text x="24" y="55" fill="#606a76" font-family="sans-serif" font-size="12">Background · foreground · semantic syntax colors · comment</text>
+
+  <text x="316" y="72" text-anchor="middle" fill="#535c68" font-family="sans-serif" font-size="10" font-weight="700">BACKGROUND</text>
+  <text x="432" y="72" text-anchor="middle" fill="#535c68" font-family="sans-serif" font-size="10" font-weight="700">FOREGROUND</text>
+  <text x="548" y="72" text-anchor="middle" fill="#535c68" font-family="sans-serif" font-size="10" font-weight="700">KEYWORD</text>
+  <text x="664" y="72" text-anchor="middle" fill="#535c68" font-family="sans-serif" font-size="10" font-weight="700">FUNCTION</text>
+  <text x="780" y="72" text-anchor="middle" fill="#535c68" font-family="sans-serif" font-size="10" font-weight="700">STRING</text>
+  <text x="896" y="72" text-anchor="middle" fill="#535c68" font-family="sans-serif" font-size="10" font-weight="700">TYPE</text>
+  <text x="1012" y="72" text-anchor="middle" fill="#535c68" font-family="sans-serif" font-size="10" font-weight="700">NUMBER</text>
+  <text x="1128" y="72" text-anchor="middle" fill="#535c68" font-family="sans-serif" font-size="10" font-weight="700">COMMENT</text>
+
+  <rect x="16" y="82" width="1228" height="84" rx="10" fill="#ffffff" stroke="#d9dde3"/>
+  <text x="30" y="116" fill="#263344" font-family="sans-serif" font-size="15" font-weight="700">paralux</text>
+  <text x="30" y="137" fill="#59697c" font-family="sans-serif" font-size="11">light · refraction</text>
+  <rect x="280" y="96" width="72" height="27" rx="5" fill="#f2f5f8" stroke="#aab3bf"/><text x="316" y="143" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#f2f5f8</text>
+  <rect x="396" y="96" width="72" height="27" rx="5" fill="#1e2b3b"/><text x="432" y="143" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#1e2b3b</text>
+  <rect x="512" y="96" width="72" height="27" rx="5" fill="#6d5c94"/><text x="548" y="143" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#6d5c94</text>
+  <rect x="628" y="96" width="72" height="27" rx="5" fill="#2f6688"/><text x="664" y="143" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#2f6688</text>
+  <rect x="744" y="96" width="72" height="27" rx="5" fill="#2f7164"/><text x="780" y="143" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#2f7164</text>
+  <rect x="860" y="96" width="72" height="27" rx="5" fill="#286e80"/><text x="896" y="143" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#286e80</text>
+  <rect x="976" y="96" width="72" height="27" rx="5" fill="#805d24"/><text x="1012" y="143" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#805d24</text>
+  <rect x="1092" y="96" width="72" height="27" rx="5" fill="#4e5e72"/><text x="1128" y="143" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#4e5e72</text>
+
+  <rect x="16" y="176" width="1228" height="84" rx="10" fill="#ffffff" stroke="#d9dde3"/>
+  <text x="30" y="210" fill="#263344" font-family="sans-serif" font-size="15" font-weight="700">patina</text>
+  <text x="30" y="231" fill="#59697c" font-family="sans-serif" font-size="11">aged · natural</text>
+  <rect x="280" y="190" width="72" height="27" rx="5" fill="#20211d"/><text x="316" y="237" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#20211d</text>
+  <rect x="396" y="190" width="72" height="27" rx="5" fill="#e2decf" stroke="#c1bcae"/><text x="432" y="237" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#e2decf</text>
+  <rect x="512" y="190" width="72" height="27" rx="5" fill="#c49a78"/><text x="548" y="237" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#c49a78</text>
+  <rect x="628" y="190" width="72" height="27" rx="5" fill="#a5b18c"/><text x="664" y="237" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#a5b18c</text>
+  <rect x="744" y="190" width="72" height="27" rx="5" fill="#86a99b"/><text x="780" y="237" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#86a99b</text>
+  <rect x="860" y="190" width="72" height="27" rx="5" fill="#89aaa5"/><text x="896" y="237" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#89aaa5</text>
+  <rect x="976" y="190" width="72" height="27" rx="5" fill="#c5ac79"/><text x="1012" y="237" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#c5ac79</text>
+  <rect x="1092" y="190" width="72" height="27" rx="5" fill="#a09d89"/><text x="1128" y="237" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#a09d89</text>
+
+  <rect x="16" y="270" width="1228" height="84" rx="10" fill="#ffffff" stroke="#d9dde3"/>
+  <text x="30" y="304" fill="#263344" font-family="sans-serif" font-size="15" font-weight="700">penumbra</text>
+  <text x="30" y="325" fill="#59697c" font-family="sans-serif" font-size="11">shadow · twilight</text>
+  <rect x="280" y="284" width="72" height="27" rx="5" fill="#191a20"/><text x="316" y="331" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#191a20</text>
+  <rect x="396" y="284" width="72" height="27" rx="5" fill="#e0dfe7" stroke="#c1bcca"/><text x="432" y="331" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#e0dfe7</text>
+  <rect x="512" y="284" width="72" height="27" rx="5" fill="#b1a0c1"/><text x="548" y="331" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#b1a0c1</text>
+  <rect x="628" y="284" width="72" height="27" rx="5" fill="#9aa8c5"/><text x="664" y="331" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#9aa8c5</text>
+  <rect x="744" y="284" width="72" height="27" rx="5" fill="#9ead9b"/><text x="780" y="331" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#9ead9b</text>
+  <rect x="860" y="284" width="72" height="27" rx="5" fill="#91a9b3"/><text x="896" y="331" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#91a9b3</text>
+  <rect x="976" y="284" width="72" height="27" rx="5" fill="#c19a9f"/><text x="1012" y="331" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#c19a9f</text>
+  <rect x="1092" y="284" width="72" height="27" rx="5" fill="#a09eaa"/><text x="1128" y="331" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#a09eaa</text>
+
+  <rect x="16" y="364" width="1228" height="84" rx="10" fill="#ffffff" stroke="#d9dde3"/>
+  <text x="30" y="398" fill="#263344" font-family="sans-serif" font-size="15" font-weight="700">petrichor</text>
+  <text x="30" y="419" fill="#59697c" font-family="sans-serif" font-size="11">rain · earth</text>
+  <rect x="280" y="378" width="72" height="27" rx="5" fill="#1b2021"/><text x="316" y="425" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#1b2021</text>
+  <rect x="396" y="378" width="72" height="27" rx="5" fill="#e0e7e3" stroke="#c1c8c4"/><text x="432" y="425" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#e0e7e3</text>
+  <rect x="512" y="378" width="72" height="27" rx="5" fill="#a4b39a"/><text x="548" y="425" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#a4b39a</text>
+  <rect x="628" y="378" width="72" height="27" rx="5" fill="#80aec2"/><text x="664" y="425" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#80aec2</text>
+  <rect x="744" y="378" width="72" height="27" rx="5" fill="#c29e7d"/><text x="780" y="425" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#c29e7d</text>
+  <rect x="860" y="378" width="72" height="27" rx="5" fill="#85aaae"/><text x="896" y="425" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#85aaae</text>
+  <rect x="976" y="378" width="72" height="27" rx="5" fill="#c9a76b"/><text x="1012" y="425" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#c9a76b</text>
+  <rect x="1092" y="378" width="72" height="27" rx="5" fill="#9aa8a3"/><text x="1128" y="425" text-anchor="middle" fill="#364150" font-family="monospace" font-size="10">#9aa8a3</text>
+</svg>
