@@ -2,7 +2,7 @@
 
 A collection of carefully crafted colorschemes for comfortable long-term coding.
 
-`paralichthys.nvim` includes four independent, low-saturation dark themes. They share consistent syntax roles and a native Neovim highlight engine, while each keeps its own palette and atmosphere.
+`paralichthys.nvim` includes one low-saturation light theme and three distinct dark themes. They share consistent syntax roles and a native Neovim highlight engine, while each keeps its own palette and atmosphere.
 
 | Theme | Character | Palette direction |
 | --- | --- | --- |
@@ -11,7 +11,7 @@ A collection of carefully crafted colorschemes for comfortable long-term coding.
 | **penumbra** | Minimal, atmospheric, restrained | Charcoal, dusty violet, muted blue, ash |
 | **petrichor** | Natural, calm, refreshing | Rainy slate, moss, earth, misty blue-gray |
 
-Paralux is the light theme; patina, penumbra, and petrichor are dark themes. All provide editor UI, classic syntax, Treesitter captures, LSP semantic tokens, diagnostics, terminal colors, and highlights for Telescope, Blink.cmp, Neo-tree, Lualine, and Which-key. Optional plugin highlight names are harmless when those plugins are absent.
+Paralux is the light theme; patina, penumbra, and petrichor are dark themes. All provide editor UI, classic syntax, Treesitter captures, LSP semantic tokens, diagnostics, terminal colors, and highlights for Telescope, Blink.cmp, Snacks Explorer, Neo-tree, NvimTree, Lualine, and Which-key. Optional plugin highlight names are harmless when those plugins are absent.
 
 ## Install
 

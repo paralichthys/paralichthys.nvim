@@ -9,9 +9,9 @@ local palette_anchors = {
   petrichor = { bg = "#1b2021", fg = "#e0e7e3", keyword = "#a4b39a", func = "#91aeb5", string = "#9bb69c", type = "#8eafab", number = "#c0a18a", muted = "#9aa8a3" },
 }
 local required = {
-  "Normal", "Comment", "Function", "luaFunc", "String", "Keyword", "@function", "@variable",
+  "Normal", "Cursor", "CursorLine", "Comment", "Function", "luaFunc", "String", "Keyword", "@function", "@variable",
   "@type", "DiagnosticError", "DiagnosticUnderlineWarn", "LspReferenceText",
-  "TelescopeSelection", "BlinkCmpMenu", "NeoTreeNormal", "WhichKey", "lualine_insert_a",
+  "TelescopeSelection", "BlinkCmpMenu", "NeoTreeNormal", "SnacksPicker", "NvimTreeNormal", "WhichKey", "lualine_insert_a",
 }
 
 local function luminance(rgb)
@@ -51,6 +51,13 @@ for _, name in ipairs(names) do
   assert(contrast(muted, normal.bg) >= 5.5, "comment contrast is too low: " .. name)
   for _, role in ipairs({ "keyword", "func", "string", "type", "number" }) do
     assert(contrast(tonumber(palette[role]:sub(2), 16), normal.bg) >= 5, role .. " contrast is too low: " .. name)
+  end
+  local cursor = vim.api.nvim_get_hl(0, { name = "Cursor", link = false })
+  assert(cursor.bg == tonumber(palette.cursor:sub(2), 16), "cursor color missing: " .. name)
+  assert(cursor.fg == tonumber(palette.cursor_text:sub(2), 16), "cursor text color missing: " .. name)
+  for _, group in ipairs({ "NeoTreeNormal", "NvimTreeNormal", "SnacksPicker" }) do
+    local explorer = vim.api.nvim_get_hl(0, { name = group, link = false })
+    assert(explorer.bg == tonumber(palette.bg_alt:sub(2), 16), group .. " background mismatch: " .. name)
   end
 end
 

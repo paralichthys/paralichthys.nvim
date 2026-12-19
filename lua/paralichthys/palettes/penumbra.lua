@@ -3,6 +3,7 @@ return {
   background_mode = "dark",
   bg = "#191a20", bg_alt = "#22232c", surface = "#2b2c35", overlay = "#373842",
   selection = "#41424e", line = "#24252e", border = "#454650",
+  cursor = "#b1a0c1", cursor_text = "#191a20",
   fg = "#e0dfe7", fg_dim = "#c2c1cc", muted = "#a09eaa", subtle = "#747680",
   accent = "#b1a0c1", accent_alt = "#91a9b3", keyword = "#b1a0c1",
   func = "#9aa8c5", type = "#91a9b3", string = "#9ead9b", number = "#c19a9f",
