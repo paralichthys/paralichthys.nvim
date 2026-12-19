@@ -1,0 +1,72 @@
+# paralichthys.nvim
+
+A collection of carefully crafted colorschemes for comfortable long-term coding.
+
+`paralichthys.nvim` includes four independent, low-saturation dark themes. They share consistent syntax roles and a native Neovim highlight engine, while each keeps its own palette and atmosphere.
+
+| Theme | Character | Palette direction |
+| --- | --- | --- |
+| **paralux** | Modern, refined, luminous | Midnight blue, lavender, muted cyan |
+| **patina** | Warm, organic, timeless | Dark olive, aged copper, sage, verdigris |
+| **penumbra** | Minimal, atmospheric, restrained | Charcoal, dusty violet, muted blue, ash |
+| **petrichor** | Natural, calm, refreshing | Rainy slate, moss, earth, misty blue-gray |
+
+All themes provide editor UI, classic syntax, Treesitter captures, LSP semantic tokens, diagnostics, terminal colors, and highlights for Telescope, Blink.cmp, Neo-tree, Lualine, and Which-key. Optional plugin highlight names are harmless when those plugins are absent.
+
+## Install
+
+With `lazy.nvim`:
+
+```lua
+{
+  "your-username/paralichthys.nvim",
+  lazy = false,
+  priority = 1000,
+  config = function()
+    vim.cmd.colorscheme("penumbra") -- paralux, patina, penumbra, or petrichor
+  end,
+}
+```
+
+For LazyVim, add the spec above as a plugin and set the selected theme in your options:
+
+```lua
+vim.cmd.colorscheme("petrichor")
+```
+
+Neovim true color is recommended (`termguicolors`); the theme does not change your terminal settings.
+
+## Customize
+
+Set palette values before loading by editing a palette module, or apply highlight overrides through the Lua API:
+
+```lua
+require("paralichthys").setup({
+  overrides = {
+    penumbra = {
+      Normal = { fg = "#d6d3dc", bg = "#1b1b22" },
+    },
+  },
+})
+vim.cmd.colorscheme("penumbra")
+```
+
+An optional `on_colors(palette)` callback can adjust a theme's semantic palette before highlights are generated. `setup({ theme = "patina" })` loads a theme immediately. Per-theme highlight overrides are applied last.
+
+## Preview and validate
+
+Open a true-color Neovim terminal, then run:
+
+```vim
+:set termguicolors
+:colorscheme paralux
+:lua require("paralichthys.preview").open()
+```
+
+The command opens three tabs with correctly assigned Java, Python, and Lua filetypes. Repeat with `patina`, `penumbra`, and `petrichor` to compare the examples in the same editor. The preview uses Neovim's built-in syntax; Treesitter captures are defined and will be used when a parser and Treesitter integration are installed.
+
+Run the automated headless suite with `make test`. It checks all four themes, key highlight coverage, terminal palette assignment, repeat loading, switching, overrides, and Java/Python/Lua filetype setup.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

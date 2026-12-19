@@ -1,0 +1,79 @@
+vim.opt.rtp:prepend(vim.fn.getcwd())
+vim.o.termguicolors = true
+
+local names = { "paralux", "patina", "penumbra", "petrichor" }
+local required = {
+  "Normal", "Comment", "Function", "String", "Keyword", "@function", "@variable",
+  "@type", "DiagnosticError", "DiagnosticUnderlineWarn", "LspReferenceText",
+  "TelescopeSelection", "BlinkCmpMenu", "NeoTreeNormal", "WhichKey", "lualine_insert_a",
+}
+
+for _, name in ipairs(names) do
+  vim.cmd.colorscheme(name)
+  assert(vim.g.colors_name == name, "colorscheme name not set: " .. name)
+  assert(vim.g.terminal_color_0 == require("paralichthys").get_palette(name).bg, "terminal palette missing: " .. name)
+  for _, group in ipairs(required) do
+    local spec = vim.api.nvim_get_hl(0, { name = group, link = false })
+    assert(next(spec) ~= nil, ("empty highlight group %s in %s"):format(group, name))
+  end
+  local normal = vim.api.nvim_get_hl(0, { name = "Normal", link = false })
+  assert(normal.fg and normal.bg, "Normal requires foreground and background: " .. name)
+end
+
+-- Repeated application and theme switching must replace previous colors cleanly.
+vim.cmd.colorscheme("paralux")
+local paralux_bg = vim.api.nvim_get_hl(0, { name = "Normal", link = false }).bg
+vim.cmd.colorscheme("penumbra")
+vim.cmd.colorscheme("paralux")
+assert(vim.api.nvim_get_hl(0, { name = "Normal", link = false }).bg == paralux_bg)
+
+-- A user override is applied after generated defaults.
+require("paralichthys").setup({ overrides = { patina = { Normal = { fg = "#eeeeee", bg = "#111111" } } } })
+vim.cmd.colorscheme("patina")
+local overridden = vim.api.nvim_get_hl(0, { name = "Normal", link = false })
+assert(overridden.fg == 0xeeeeee and overridden.bg == 0x111111, "theme override was not applied")
+
+-- Palette callbacks operate on a fresh palette copy for every load.
+require("paralichthys").setup({ on_colors = function(palette) palette.bg = "#010203" end })
+vim.cmd.colorscheme("patina")
+assert(vim.api.nvim_get_hl(0, { name = "Normal", link = false }).bg == 0x010203)
+require("paralichthys").setup()
+vim.cmd.colorscheme("patina")
+assert(vim.api.nvim_get_hl(0, { name = "Normal", link = false }).bg ~= 0x010203, "palette callback leaked into cached palette")
+
+local old_terminal_bg = vim.g.terminal_color_0
+require("paralichthys").setup({ terminal = false })
+vim.cmd.colorscheme("penumbra")
+assert(vim.g.terminal_color_0 == old_terminal_bg, "terminal=false should preserve terminal colors")
+require("paralichthys").setup()
+
+-- Verify built-in syntax recognition is available for all validation languages.
+vim.cmd("syntax on")
+for filetype, fixture in pairs({
+  java = { lines = { "public class Weather {", "  private String forecast = \"rain\";", "}" }, column = 1 },
+  python = { lines = { "class Garden:", "    def freshen(self, amount=1):", "        return amount" }, column = 1 },
+  lua = { lines = { "local function freshen(amount)", "  return amount or 1", "end" }, column = 1 },
+}) do
+  vim.cmd("enew")
+  vim.api.nvim_buf_set_lines(0, 0, -1, false, fixture.lines)
+  vim.bo.filetype = filetype
+  assert(vim.bo.filetype == filetype, "filetype fixture failed: " .. filetype)
+  local syntax_group = vim.fn.synIDattr(vim.fn.synID(1, fixture.column, 1), "name")
+  assert(syntax_group ~= "", "built-in syntax did not recognize " .. filetype)
+end
+
+local tabs_before = #vim.api.nvim_list_tabpages()
+require("paralichthys.preview").open()
+local preview_types = {}
+for _, tab in ipairs(vim.api.nvim_list_tabpages()) do
+  local win = vim.api.nvim_tabpage_get_win(tab)
+  local buf = vim.api.nvim_win_get_buf(win)
+  local name = vim.api.nvim_buf_get_name(buf)
+  if name:match("paralichthys%-") then preview_types[vim.bo[buf].filetype] = true end
+end
+assert(#vim.api.nvim_list_tabpages() == tabs_before + 3, "preview should open three language tabs")
+for _, filetype in ipairs({ "java", "python", "lua" }) do
+  assert(preview_types[filetype], "preview missing " .. filetype .. " tab")
+end
+
+print("paralichthys headless checks passed")
