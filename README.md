@@ -13,7 +13,7 @@ A collection of carefully crafted colorschemes for comfortable long-term coding.
 
 Paralux is the light theme; patina, penumbra, and petrichor are dark themes. All provide editor UI, classic syntax, Treesitter captures, LSP semantic tokens, diagnostics, terminal colors, and highlights for Telescope, Blink.cmp, Snacks Explorer, Neo-tree, NvimTree, Lualine, and Which-key. Optional plugin highlight names are harmless when those plugins are absent.
 
-Theme Previews
+## Theme Previews
 
 <table>
   <tr>
