@@ -13,6 +13,27 @@ A collection of carefully crafted colorschemes for comfortable long-term coding.
 
 Paralux is the light theme; patina, penumbra, and petrichor are dark themes. All provide editor UI, classic syntax, Treesitter captures, LSP semantic tokens, diagnostics, terminal colors, and highlights for Telescope, Blink.cmp, Snacks Explorer, Neo-tree, NvimTree, Lualine, and Which-key. Optional plugin highlight names are harmless when those plugins are absent.
 
+Theme Previews
+
+<table>
+  <tr>
+    <th width="50%">Paralux · Light</th>
+    <th width="50%">Patina · Dark</th>
+  </tr>
+  <tr>
+    <td><img src="assets/paralux.png" alt="Paralux colorscheme preview"></td>
+    <td><img src="assets/patina.png" alt="Patina colorscheme preview"></td>
+  </tr>
+  <tr>
+    <th>Penumbra · Dark</th>
+    <th>Petrichor · Dark</th>
+  </tr>
+  <tr>
+    <td><img src="assets/penumbra.png" alt="Penumbra colorscheme preview"></td>
+    <td><img src="assets/petrichor.png" alt="Petrichor colorscheme preview"></td>
+  </tr>
+</table>
+
 ## Install
 
 With `lazy.nvim`:
